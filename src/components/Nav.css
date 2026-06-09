@@ -1,0 +1,36 @@
+.nav {
+  background: var(--primary);
+  padding: 0;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.85rem 1.5rem;
+  color: var(--white);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.nav-link:hover {
+  background: var(--primary-dark);
+}
+
+@media (max-width: 600px) {
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .nav-link {
+    padding: 0.7rem 1rem;
+    font-size: 0.85rem;
+  }
+}
